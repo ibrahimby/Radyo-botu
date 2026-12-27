@@ -1,0 +1,9 @@
+// RADYO LİSTESİ
+// Yeni radyo eklemek için bir satır ekle -> isim (boşluksuz, küçük harf): 'yayın linki',
+// Her satırın sonunda virgül olsun. Kaydettikten sonra botu yeniden başlat.
+module.exports = {
+  powerturk: 'http://powerturk.listenpowerapp.com/powerturk/mpeg/icecast.audio',
+  groovesalad: 'https://ice1.somafm.com/groovesalad-128-mp3',
+  defcon: 'https://ice1.somafm.com/defcon-128-mp3',
+  // ornek: 'https://radyo-linki.com/yayin',
+};

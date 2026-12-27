@@ -3,7 +3,6 @@ const {
   joinVoiceChannel, createAudioPlayer, createAudioResource, getVoiceConnection,
   AudioPlayerStatus, VoiceConnectionStatus, entersState,
 } = require('@discordjs/voice');
-const RADYOLAR = require('./radyolar.js')
 const VARSAYILAN_URL = 'https://www.youtube.com/watch?v=z097jPyKeeo'; // URL yazılmazsa bu çalar
 const TOKEN = process.env.DISCORD_TOKEN;
 if (!TOKEN) {
